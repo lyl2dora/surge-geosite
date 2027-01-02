@@ -1,0 +1,5 @@
+# Surge RULE-SET: geosite-mediascope-ru
+# Source: v2fly/domain-list-community
+# Rules: 2
+DOMAIN-SUFFIX,mediascope.net
+DOMAIN-SUFFIX,tns-counter.ru

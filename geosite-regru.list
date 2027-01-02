@@ -1,0 +1,7 @@
+# Surge RULE-SET: geosite-regru
+# Source: v2fly/domain-list-community
+# Rules: 4
+DOMAIN-SUFFIX,reg.cloud
+DOMAIN-SUFFIX,reg.com
+DOMAIN-SUFFIX,reg.ru
+DOMAIN-SUFFIX,regprivate.ru

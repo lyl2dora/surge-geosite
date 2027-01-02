@@ -1,0 +1,5 @@
+# Surge RULE-SET: geosite-category-social-media-!cn@telemetry
+# Source: v2fly/domain-list-community
+# Rules: 2
+DOMAIN,o30969.ingest.us.sentry.io
+DOMAIN,stats.vk-portal.net

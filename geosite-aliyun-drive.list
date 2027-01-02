@@ -1,0 +1,8 @@
+# Surge RULE-SET: geosite-aliyun-drive
+# Source: v2fly/domain-list-community
+# Rules: 5
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,aliyundrive.cloud
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,aliyundrive.net
+DOMAIN-SUFFIX,yunpan.aliyun.com

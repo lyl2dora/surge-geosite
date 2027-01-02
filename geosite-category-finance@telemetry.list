@@ -1,0 +1,5 @@
+# Surge RULE-SET: geosite-category-finance@telemetry
+# Source: v2fly/domain-list-community
+# Rules: 2
+DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN-SUFFIX,paypalbeacon.com

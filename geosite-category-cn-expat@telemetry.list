@@ -1,0 +1,6 @@
+# Surge RULE-SET: geosite-category-cn-expat@telemetry
+# Source: v2fly/domain-list-community
+# Rules: 3
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com

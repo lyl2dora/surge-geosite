@@ -1,0 +1,9 @@
+# Surge RULE-SET: geosite-oschina
+# Source: v2fly/domain-list-community
+# Rules: 6
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,moark.com
+DOMAIN-SUFFIX,oschina.cn
+DOMAIN-SUFFIX,oschina.net
